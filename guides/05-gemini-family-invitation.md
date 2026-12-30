@@ -18,7 +18,7 @@
 | Pro 成品号 | 66.82 | 10 | 标注一个月，未含反重力功能 |
 | Pro 充值 | 36.19 | 有货 | 不含 GCP，不可用 Antigravity |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:45:29 至 21:45:33。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals/gemini)，北京时间 2026-12-26 21:45:29 至 21:45:33。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[Gemini Pro 共享拼车](https://aibuy.top/share/price/9dde1d52272047a918818211)、[Gemini Pro 成品号](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f)、[Gemini Pro 代充](https://aibuy.top/share/price/fc897b98ac9928181f91bb03)。
 

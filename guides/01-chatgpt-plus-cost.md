@@ -20,7 +20,7 @@
 | Plus 一天使用权 | 11.31 | 有货 | 另有押金，不能用作月费样本 |
 | Plus 临近到期 | 20.92 | 有货 | 标题仅承诺首次登录 |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:43:32 至 21:44:46。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals/chatgpt)，北京时间 2026-12-26 21:43:32 至 21:44:46。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[ChatGPT Plus 代充](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd)、[ChatGPT Plus 成品号](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1)。
 

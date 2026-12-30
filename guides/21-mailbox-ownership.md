@@ -23,7 +23,7 @@
 | Outlook 标为全新 | 0.02 | 12040 | 与上一条同价，需核对恢复权 |
 | Gemini Pro 成品分组 | 5.65 | 53 | 标题只有 Gmail 与号龄，未写会员权益 |
 
-抽样自 [AIBuy 邮箱与订阅分类](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:45:29 至 21:46:04。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 邮箱与订阅分类](https://aibuy.top/deals/email)，北京时间 2026-12-26 21:45:29 至 21:46:04。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[Gmail 邮箱](https://aibuy.top/share/price/2ff5a0f38607ae906353a42f)、[Outlook / Hotmail 邮箱](https://aibuy.top/share/price/f3995c1f3676e3cb50b3a14a)、[Gemini Pro 成品号](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f)。
 

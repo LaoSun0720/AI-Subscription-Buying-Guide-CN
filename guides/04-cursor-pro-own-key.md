@@ -18,7 +18,7 @@
 | Pro+ | 411.81 | 132 | 仅首次登录保障 |
 | Ultra 月卡 | 906.4 | 2 | 订阅保障写明 28 天 |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:46:11。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals/cursor)，北京时间 2026-12-26 21:46:11。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[Cursor 成品号](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e)。
 

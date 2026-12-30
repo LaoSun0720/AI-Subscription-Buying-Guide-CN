@@ -50,8 +50,8 @@ def compare_subscription_paths() -> dict:
                 else "PAYG API is cheaper than Max 5x at this volume"
             ),
         },
-        "liveDenoisedPriceComparison": "https://aibuy.top/?view=deals",
-        "scamBlacklistCheck": "https://aibuy.top/?view=risk",
+        "liveDenoisedPriceComparison": "https://aibuy.top/deals",
+        "scamBlacklistCheck": "https://aibuy.top/risk",
         "full27ProcurementGuides": "https://aibuy.top/guides/",
     }
 

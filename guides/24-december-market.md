@@ -42,7 +42,7 @@
 | Cursor 成品号 | 5 | 5 | 0 | 92.11 至 906.4 |
 | SuperGrok 成品号 | 3 | 3 | 0 | 53.97 至 288.4 |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:43:32 至 21:46:11。以下回查链接对应上表八个规格。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals)，北京时间 2026-12-26 21:43:32 至 21:46:11。以下回查链接对应上表八个规格。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[ChatGPT Plus 代充](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd)、[ChatGPT Plus 成品号](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1)、[ChatGPT Pro 代充](https://aibuy.top/share/price/8819a10cd70d42fff8d230bc)、[Claude Pro 成品号](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b)、[Claude Max 代充](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13)、[Gemini Pro 成品号](https://aibuy.top/share/price/564953cb34cfef194f8a0d2f)、[Cursor 成品号](https://aibuy.top/share/price/8f663b60bfb807e96b9cba0e)、[SuperGrok 成品号](https://aibuy.top/share/price/751c3b1548316d7cbd089ec2)。
 
@@ -70,7 +70,7 @@ Cursor 成品号的样本同时涉及 Pro、Pro+ 和 Ultra。即使都是同一�
 
 ## API 供需和渠道结算不能合在一张价格排行榜
 
-本轮另核对了二十四张[渠道卡片](https://aibuy.top/?view=paofu)，Claude 分区二十张、Gemini 四张，GPT 分区没有样本。卡片里可见面向特定资源和任务的分档结算条件。供需区又能看到接口供应和采购需求。渠道分区暂无记录，不能据此推断没有相关接口供需。
+本轮另核对了二十四张[渠道卡片](https://aibuy.top/paofu)，Claude 分区二十张、Gemini 四张，GPT 分区没有样本。卡片里可见面向特定资源和任务的分档结算条件。供需区又能看到接口供应和采购需求。渠道分区暂无记录，不能据此推断没有相关接口供需。
 
 以公开帖 [10068](https://aibuy.top/share/post/10068) 和 [10059](https://aibuy.top/share/post/10059) 为例，前者写了一个未说明基准的数字，后者标了倍率，但涉及不同模型，缺少可直接对应的完整计价基准。采购方还需要输入和输出单价、缓存读写、失败重试、币种以及实际生效时间。只拿倍率比较，会把计量基数和业务负载一起忽略。
 

@@ -20,7 +20,7 @@
 | SuperGrok 月卡 | 74.2 | 624 | 三人共享，与独享分开 |
 | SuperGrok 成品号 | 288.4 | 1 | 标明 30 天，订阅保障仅 48 小时 |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:45:41 至 21:45:54。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals/grok)，北京时间 2026-12-26 21:45:41 至 21:45:54。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[Grok Premium 代充](https://aibuy.top/share/price/5a7f5bee25927684d87793f0)、[Grok Premium+ 成品号](https://aibuy.top/share/price/8217598c6b478b719f4e7b8c)、[Grok Premium 成品号](https://aibuy.top/share/price/a39faabaf9e9b0e9d158cf85)、[SuperGrok 成品号](https://aibuy.top/share/price/751c3b1548316d7cbd089ec2)。
 

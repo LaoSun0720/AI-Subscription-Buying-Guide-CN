@@ -18,7 +18,7 @@
 | 对接帖 10054 | 站内记录 | 日用量 | 业务用量不足以直接换算卡时 |
 | 对接帖 10059 | 站内记录 | 模型倍率 | 只有倍数，无法得到每卡每小时单价 |
 
-抽样自 [AIBuy 资源对接](https://aibuy.top/?view=matching)，北京时间 2026-12-26 21:48:26 至 22:13:40。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 资源对接](https://aibuy.top/)，北京时间 2026-12-26 21:48:26 至 22:13:40。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[LLM VRAM Calculator](https://aibuy.top/share/tool/curated-llm-vram-calc)、[TensorRT-LLM](https://aibuy.top/share/tool/curated-tensorrt-llm)、[vLLM](https://aibuy.top/share/tool/vllm)、[需求与报价 10054](https://aibuy.top/share/post/10054)、[需求与报价 10059](https://aibuy.top/share/post/10059)。
 

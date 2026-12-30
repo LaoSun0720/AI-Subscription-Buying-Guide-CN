@@ -16,7 +16,7 @@
 | Pro 月卡 | 160 | 84 | 中途失效有没有书面处理约定？ |
 | Plus 代充 | 108 | 有货 | 订阅保障期限从哪个时间点算？ |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:43:32 至 21:45:11。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals)，北京时间 2026-12-26 21:43:32 至 21:45:11。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[ChatGPT Plus 成品号](https://aibuy.top/share/price/3e8050cea7782edbb6f780e1)、[Claude Pro 成品号](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b)、[ChatGPT Plus 代充](https://aibuy.top/share/price/23e14963a3f30dc9d3ec8fbd)。
 

@@ -1,15 +1,15 @@
 # 2026 中文 AI 订阅采购核验、野卡停服替代与买号防骗手册
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![实时去噪比价](https://img.shields.io/badge/AIBuy-61个规格实时去噪底价-0284c7)](https://aibuy.top/?view=deals)
-[![防骗黑名单查询](https://img.shields.io/badge/AIBuy-跑路号商与收款码核验-dc2626)](https://aibuy.top/?view=risk)
+[![实时去噪比价](https://img.shields.io/badge/AIBuy-140+个规格实时去噪底价-0284c7)](https://aibuy.top/deals)
+[![防骗黑名单查询](https://img.shields.io/badge/AIBuy-跑路号商与收款码核验-dc2626)](https://aibuy.top/risk)
 
 买 **ChatGPT Plus / Pro**、**Claude Pro / Max 5x / 20x**、**Cursor Pro**、**Gemini Advanced / Ultra**、**SuperGrok** 前必看的交付条件核验与成本测算仓库：
 
 - 把「官网订阅、Apple 美区礼品卡内购、第三方原号代充、独享成品号、共享拼车、日租/首登号」按**账号归属、账单凭证与退款责任**拆开核算，拒绝拿「只保首登 / 日租押金 / 10 件起购 / 库存未知」的引流价当成整月预算。
 - 附零依赖成本临界点测算脚本 [`subscription_break_even.py`](subscription_break_even.py)，一键测算重度编码场景下买 **Claude Max** 还是接 **按量 API（含缓存命中）** 更省钱。
-- 实时全网去噪比价库（61 个规格自动剔除日抛/押金/纯邮箱假底价）：https://aibuy.top/?view=deals
-- 下单前查商家域名 / 微信 / QQ / Telegram 历史风险曝光：https://aibuy.top/?view=risk
+- 实时全网去噪比价库（140+ 个规格自动剔除日抛/押金/纯邮箱假底价）：https://aibuy.top/deals
+- 下单前查商家域名 / 微信 / QQ / Telegram 历史风险曝光：https://aibuy.top/risk
 
 ---
 

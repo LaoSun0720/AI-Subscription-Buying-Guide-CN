@@ -23,7 +23,7 @@
 | 短期批量交付 | 99.704 | 13 | 十件起购，页面四舍五入为 99.70 元 |
 | 首登保障 | 180.4 | 28 | 首次能登录与后续可用分别取证 |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:45:11 至 21:45:13。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals/claude)，北京时间 2026-12-26 21:45:11 至 21:45:13。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[Claude Pro 代充](https://aibuy.top/share/price/4d4cade2e889e33c27b50faa)、[Claude Pro 成品号](https://aibuy.top/share/price/ebfa81fd4e9f544bad3aee1b)。
 

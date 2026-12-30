@@ -16,7 +16,7 @@ AIBuy 收录的 WildCard 历史记录提到，二〇二五年七月出现服务�
 | FomePay 历史服务预警 | 2026-12-22 | 网站域名 | 0 |
 | NobePay 历史服务预警 | 2026-12-22 | 网站域名 | 0 |
 
-核对自 [AIBuy 风险查询](https://aibuy.top/?view=risk)，北京时间 2026-12-26 21:48:07 至 21:48:15。目录及记录会更新，具体状态以原页面为准。
+核对自 [AIBuy 风险查询](https://aibuy.top/risk)，北京时间 2026-12-26 21:48:07 至 21:48:15。目录及记录会更新，具体状态以原页面为准。
 
 可回查的页面有[WildCard 历史服务预警](https://aibuy.top/share/risk/48)、[FomePay 历史服务预警](https://aibuy.top/share/risk/47)、[NobePay 历史服务预警](https://aibuy.top/share/risk/51)。
 

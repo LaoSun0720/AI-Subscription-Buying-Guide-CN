@@ -17,7 +17,7 @@
 | Max 20x 月卡 | 1460 | 2 | 标注美区卡付，与首行先对周期 |
 | Max 20x 续费 | 1619.2 | 有货 | 仅限已有账单记录的老账号 |
 
-抽样自 [AIBuy 比价库](https://aibuy.top/?view=deals)，北京时间 2026-12-26 21:45:18。挂牌与库存随时变动，非成交或结算凭证。
+抽样自 [AIBuy 比价库](https://aibuy.top/deals/claude)，北京时间 2026-12-26 21:45:18。挂牌与库存随时变动，非成交或结算凭证。
 
 可回查的页面有[Claude Max 代充](https://aibuy.top/share/price/380b47a4ef83ea68f6857f13)。
 
