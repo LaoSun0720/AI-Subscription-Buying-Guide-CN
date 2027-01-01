@@ -1,6 +1,6 @@
 # AIBuy 全量细分规格实时去噪底价表（145 规格 / 3151 报价）
 
-> 自动同步时间：`2027-01-02 02:17 CST` ｜ 在线实时版：[https://aibuy.top/deals](https://aibuy.top/deals)
+> 自动同步时间：`2027-01-02 02:18 CST` ｜ 在线实时版：[https://aibuy.top/deals](https://aibuy.top/deals)
 
 | 分类 | 细分规格 | 去噪最低价 | 市场中位价 | 在售条数 |
 | --- | --- | :---: | :---: | :---: |

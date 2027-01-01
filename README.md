@@ -4,7 +4,7 @@
 [![实时去噪比价](https://img.shields.io/badge/AIBuy-145%20规格%20%7C%203151%20报价-0284c7)](https://aibuy.top/deals)
 [![防骗黑名单](https://img.shields.io/badge/AIBuy-防骗档案%204%20条-dc2626)](https://aibuy.top/risk)
 
-> 自动同步时间：`2027-01-02 02:17 CST` ｜ 覆盖 **145** 个细分规格、**3151** 条在售去噪报价（自动剔除日租/押金/二验盲盒假低价）。在线版：[https://aibuy.top/deals](https://aibuy.top/deals)
+> 自动同步时间：`2027-01-02 02:18 CST` ｜ 覆盖 **145** 个细分规格、**3151** 条在售去噪报价（自动剔除日租/押金/二验盲盒假低价）。在线版：[https://aibuy.top/deals](https://aibuy.top/deals)
 
 ## 一、核心热门规格今日实时底价速览
 
